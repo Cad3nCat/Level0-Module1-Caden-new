@@ -52,6 +52,7 @@ public class SecretMessageBox {
 	// 5. If the password does not match, pop-up "INTRUDER!!"
 	else {
 		JOptionPane.showMessageDialog(null, "INTRUDER!!!");
+		JOptionPane.showMessageDialog(null, "The password was"+p);
 	}
 	}
 }
